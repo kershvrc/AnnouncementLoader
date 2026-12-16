@@ -8,7 +8,7 @@ using UdonSharpEditor;
 
 public static class AnnouncementBoardGenerator
 {
-    [MenuItem("Tools/KershVRC/Generate Announcement Board Prefab")]
+    [MenuItem("Tools/KershVRC/Generate AnnouncementBoard Prefab")]
     public static void GenerateAnnouncementBoard()
     {
         // 1. Create Root GameObject
